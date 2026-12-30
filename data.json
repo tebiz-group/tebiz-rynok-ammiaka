@@ -1,0 +1,29 @@
+{
+  "publisher": "Tebiz Group",
+  "source": "База данных Tebiz Group",
+  "license": "CC-BY-4.0",
+  "repo": "tebiz-rynok-ammiaka",
+  "slug": "tebiz-rynok-ammiaka",
+  "hub": "Промышленных газов",
+  "title": "Анализ рынка аммиака в России",
+  "url": "https://tebiz.ru/mi/rynok-ammiaka-v-rossii",
+  "description": "",
+  "version": "2026.2",
+  "generated_at": "2026-12-30T15:00:06+00:00",
+  "market": {
+    "growth_tag": "Стабильный",
+    "import_trend": true,
+    "forecast_tag": "Позитивный прогноз",
+    "sector": "",
+    "period": "",
+    "pages": "",
+    "updated": "",
+    "price_rub": 109800,
+    "hs6": [],
+    "okpd2": [],
+    "trends": [],
+    "patterns": [],
+    "sections": [],
+    "signals": []
+  }
+}
